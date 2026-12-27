@@ -4,7 +4,7 @@ A modern, fast **offline + online Spotify-style Android music player** crafted b
 
 ---
 
-## Latest Release: **v3.1.9** (UI Build `#319`)
+## Latest Release: **v3.1.9** (UI Build `#320`)
 
 **[⬇️ Download Glide-v3.1.9-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.1.9-signed.apk)**  
 Or view the full release page: **[https://github.com/Gautam577127/Glide-Updates/releases/latest](https://github.com/Gautam577127/Glide-Updates/releases/latest)**
@@ -12,10 +12,10 @@ Or view the full release page: **[https://github.com/Gautam577127/Glide-Updates/
 | Detail | Value |
 | :--- | :--- |
 | **App Version** | `v3.1.9` (`versionCode 319`) |
-| **UI Build** | `#319` |
+| **UI Build** | `#320` |
 | **Updated** | `2026-12-27` |
 | **Direct APK** | [Glide-v3.1.9-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.1.9-signed.apk) |
-| **APK SHA-256** | `4d1040ee12a9209f6ed13f88a8ff71294f88f3e4fdc35e0a2a7bb6bed06aea90` |
+| **APK SHA-256** | `d44338fb77b440d23f8983b3acf37f190084e3db3e9bb2d8454d63858c037d98` |
 
 ### What's New
 - Fixed player timeline getting stuck at 0:00 while songs play (monotonic fallback + live elapsed sync)
