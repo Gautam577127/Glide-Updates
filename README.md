@@ -4,7 +4,7 @@ A modern, fast **offline + online Spotify-style Android music player** crafted b
 
 ---
 
-## Latest Release: **v3.1.9** (UI Build `#320`)
+## Latest Release: **v3.1.9** (UI Build `#321`)
 
 **[⬇️ Download Glide-v3.1.9-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.1.9-signed.apk)**  
 Or view the full release page: **[https://github.com/Gautam577127/Glide-Updates/releases/latest](https://github.com/Gautam577127/Glide-Updates/releases/latest)**
@@ -12,18 +12,13 @@ Or view the full release page: **[https://github.com/Gautam577127/Glide-Updates/
 | Detail | Value |
 | :--- | :--- |
 | **App Version** | `v3.1.9` (`versionCode 319`) |
-| **UI Build** | `#320` |
+| **UI Build** | `#321` |
 | **Updated** | `2026-12-27` |
 | **Direct APK** | [Glide-v3.1.9-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.1.9-signed.apk) |
-| **APK SHA-256** | `d44338fb77b440d23f8983b3acf37f190084e3db3e9bb2d8454d63858c037d98` |
+| **APK SHA-256** | `f4a795e5414a5883bd2d4163c0f43500f79a65390215852554fd036d26ebd14d` |
 
 ### What's New
-- Fixed player timeline getting stuck at 0:00 while songs play (monotonic fallback + live elapsed sync)
-- Fixed green G placeholder logos in Personalize Glide & Your Creators with disk cover cache + lazy portrait resolver
-- Added optional Spotify Large Catalog (Encore) design in Settings → Appearance (off by default)
-- Fixed compressed/wrapped buttons in Settings, Save Folder picker, and tab/back header transition glitches
-- Added structured About & User Guide section in Settings with point-wise feature guide
-- Update notes now render cleanly point-wise instead of a single paragraph
+> Bugs Fixed
 
 ---
 
