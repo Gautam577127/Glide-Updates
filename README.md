@@ -4,21 +4,26 @@ A modern, fast **offline + online Spotify-style Android music player** crafted b
 
 ---
 
-## Latest Release: **v3.1.8** (UI Build `#318`)
+## Latest Release: **v3.1.9** (UI Build `#319`)
 
-**[⬇️ Download Glide-v3.1.8-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.1.8-signed.apk)**  
+**[⬇️ Download Glide-v3.1.9-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.1.9-signed.apk)**  
 Or view the full release page: **[https://github.com/Gautam577127/Glide-Updates/releases/latest](https://github.com/Gautam577127/Glide-Updates/releases/latest)**
 
 | Detail | Value |
 | :--- | :--- |
-| **App Version** | `v3.1.8` (`versionCode 318`) |
-| **UI Build** | `#318` |
+| **App Version** | `v3.1.9` (`versionCode 319`) |
+| **UI Build** | `#319` |
 | **Updated** | `2026-12-27` |
-| **Direct APK** | [Glide-v3.1.8-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.1.8-signed.apk) |
-| **APK SHA-256** | `4c20cdca0abfbbaef12bbc3d9bfd27cc93652a47d32293c9395f7dc11b06db57` |
+| **Direct APK** | [Glide-v3.1.9-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.1.9-signed.apk) |
+| **APK SHA-256** | `4d1040ee12a9209f6ed13f88a8ff71294f88f3e4fdc35e0a2a7bb6bed06aea90` |
 
 ### What's New
-> Fixed Queue logic: playing song is now always pinned at the top with upcoming songs right below (and previously-above songs wrapped underneath), smooth drag-reorder stays strictly inside Up Next, and unlimited taste-matched songs keep auto-adding during playback & when scrolling down — zero duplicates or off-taste clutter.
+- Fixed player timeline getting stuck at 0:00 while songs play (monotonic fallback + live elapsed sync)
+- Fixed green G placeholder logos in Personalize Glide & Your Creators with disk cover cache + lazy portrait resolver
+- Added optional Spotify Large Catalog (Encore) design in Settings → Appearance (off by default)
+- Fixed compressed/wrapped buttons in Settings, Save Folder picker, and tab/back header transition glitches
+- Added structured About & User Guide section in Settings with point-wise feature guide
+- Update notes now render cleanly point-wise instead of a single paragraph
 
 ---
 
@@ -33,6 +38,6 @@ Or view the full release page: **[https://github.com/Gautam577127/Glide-Updates/
 ---
 
 ## How to Install (Friends & New Users)
-1. Tap the **[Download Glide-v3.1.8-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.1.8-signed.apk)** link above on your Android phone.
+1. Tap the **[Download Glide-v3.1.9-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.1.9-signed.apk)** link above on your Android phone.
 2. Open the downloaded `.apk` file (allow **"Install unknown apps"** for your browser if prompted).
 3. Once installed, **Glide** automatically checks this channel for future updates inside **Settings → Updates**.
