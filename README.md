@@ -4,26 +4,21 @@ A modern, fast **offline + online Spotify-style Android music player** crafted b
 
 ---
 
-## Latest Release: **v3.2.0** (UI Build `#320`)
+## Latest Release: **v3.2.1** (UI Build `#321`)
 
-**[⬇️ Download Glide-v3.2.0-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.0-signed.apk)**  
+**[⬇️ Download Glide-v3.2.1-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.1-signed.apk)**  
 Or view the full release page: **[https://github.com/Gautam577127/Glide-Updates/releases/latest](https://github.com/Gautam577127/Glide-Updates/releases/latest)**
 
 | Detail | Value |
 | :--- | :--- |
-| **App Version** | `v3.2.0` (`versionCode 320`) |
-| **UI Build** | `#320` |
+| **App Version** | `v3.2.1` (`versionCode 321`) |
+| **UI Build** | `#321` |
 | **Updated** | `2026-12-27` |
-| **Direct APK** | [Glide-v3.2.0-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.0-signed.apk) |
-| **APK SHA-256** | `6475c343836ee1c6b7f645cf58331463057ca7c850f97721081c02faecc67e48` |
+| **Direct APK** | [Glide-v3.2.1-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.1-signed.apk) |
+| **APK SHA-256** | `699c8734424a341535d60a2e9ba1e30f873f85783d6f526d8953784f25cd0dd5` |
 
 ### What's New
-- Permanent streaming fix: replaced bot-blocked ANDROID_VR priority with parallel IOS + ANDROID multi-CDN failover + fast watchdogs
-- Universal Cellular <-> Wi-Fi seamless switching: active Android Network binding, fresh-socket recovery, and auto-resume at exact timestamp
-- Instant Spotify-style track startup: pre-buffers audio headers in RAM headCache for Quick Picks, Search, Artist, Playlists & Up Next
-- Fixed same-name songs by different creators wrongly showing Saved or skipping downloads (now artist-aware + auto-disambiguates filenames)
-- Fixed left-off resume getting wiped on notification cross (x) close and fixed online tracks resuming from saved position
-- Fixed online lyrics not updating hand-to-hand, seek bar tap-freeze, and Settings media preview background
+> Performance improvements and bug fixes.
 
 ---
 
@@ -38,6 +33,6 @@ Or view the full release page: **[https://github.com/Gautam577127/Glide-Updates/
 ---
 
 ## How to Install (Friends & New Users)
-1. Tap the **[Download Glide-v3.2.0-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.0-signed.apk)** link above on your Android phone.
+1. Tap the **[Download Glide-v3.2.1-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.1-signed.apk)** link above on your Android phone.
 2. Open the downloaded `.apk` file (allow **"Install unknown apps"** for your browser if prompted).
 3. Once installed, **Glide** automatically checks this channel for future updates inside **Settings → Updates**.
