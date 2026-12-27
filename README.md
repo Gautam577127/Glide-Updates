@@ -15,10 +15,15 @@ Or view the full release page: **[https://github.com/Gautam577127/Glide-Updates/
 | **UI Build** | `#320` |
 | **Updated** | `2026-12-27` |
 | **Direct APK** | [Glide-v3.2.0-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.0-signed.apk) |
-| **APK SHA-256** | `01e0dc527dced0e03928ba18c6805b2822265705a0e076308527e40ec95917ce` |
+| **APK SHA-256** | `6475c343836ee1c6b7f645cf58331463057ca7c850f97721081c02faecc67e48` |
 
 ### What's New
-> Bugs and errors are Fixed in this update
+- Permanent streaming fix: replaced bot-blocked ANDROID_VR priority with parallel IOS + ANDROID multi-CDN failover + fast watchdogs
+- Universal Cellular <-> Wi-Fi seamless switching: active Android Network binding, fresh-socket recovery, and auto-resume at exact timestamp
+- Instant Spotify-style track startup: pre-buffers audio headers in RAM headCache for Quick Picks, Search, Artist, Playlists & Up Next
+- Fixed same-name songs by different creators wrongly showing Saved or skipping downloads (now artist-aware + auto-disambiguates filenames)
+- Fixed left-off resume getting wiped on notification cross (x) close and fixed online tracks resuming from saved position
+- Fixed online lyrics not updating hand-to-hand, seek bar tap-freeze, and Settings media preview background
 
 ---
 
