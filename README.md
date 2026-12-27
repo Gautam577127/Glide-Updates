@@ -4,21 +4,21 @@ A modern, fast **offline + online Spotify-style Android music player** crafted b
 
 ---
 
-## Latest Release: **v3.1.9** (UI Build `#321`)
+## Latest Release: **v3.2.0** (UI Build `#320`)
 
-**[⬇️ Download Glide-v3.1.9-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.1.9-signed.apk)**  
+**[⬇️ Download Glide-v3.2.0-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.0-signed.apk)**  
 Or view the full release page: **[https://github.com/Gautam577127/Glide-Updates/releases/latest](https://github.com/Gautam577127/Glide-Updates/releases/latest)**
 
 | Detail | Value |
 | :--- | :--- |
-| **App Version** | `v3.1.9` (`versionCode 319`) |
-| **UI Build** | `#321` |
+| **App Version** | `v3.2.0` (`versionCode 320`) |
+| **UI Build** | `#320` |
 | **Updated** | `2026-12-27` |
-| **Direct APK** | [Glide-v3.1.9-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.1.9-signed.apk) |
-| **APK SHA-256** | `f4a795e5414a5883bd2d4163c0f43500f79a65390215852554fd036d26ebd14d` |
+| **Direct APK** | [Glide-v3.2.0-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.0-signed.apk) |
+| **APK SHA-256** | `01e0dc527dced0e03928ba18c6805b2822265705a0e076308527e40ec95917ce` |
 
 ### What's New
-> Bugs Fixed
+> Bugs and errors are Fixed in this update
 
 ---
 
@@ -33,6 +33,6 @@ Or view the full release page: **[https://github.com/Gautam577127/Glide-Updates/
 ---
 
 ## How to Install (Friends & New Users)
-1. Tap the **[Download Glide-v3.1.9-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.1.9-signed.apk)** link above on your Android phone.
+1. Tap the **[Download Glide-v3.2.0-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.0-signed.apk)** link above on your Android phone.
 2. Open the downloaded `.apk` file (allow **"Install unknown apps"** for your browser if prompted).
 3. Once installed, **Glide** automatically checks this channel for future updates inside **Settings → Updates**.
