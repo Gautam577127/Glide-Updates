@@ -1,47 +1,42 @@
 # Glide — Android Music Player
 
-Offline + online Android music player by **Gautam Yadav** — synced lyrics, studio visualizers, folder/playlist tools, glass themes, and RSA-2048 signed updates.
+Fast, modern **offline + online Android music player** crafted by **Gautam Yadav** — synced lyrics, artwork-adaptive visualizers, customizable glass/solid themes, and RSA-2048 signed OTA updates.
 
 ---
 
-## Choose Your Build
+## Download Stable Release — **Glide v3.2.10**
 
-| Build | Best For | Direct Download | Release Page |
-| :--- | :--- | :--- | :--- |
-| **Glide v3.2.6 (Stable)** | Recommended for everyday reliable use | **[Download Glide-v3.2.6-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/stable-v3.2.6/Glide-v3.2.6-signed.apk)** | [v3.2.6 Stable](https://github.com/Gautam577127/Glide-Updates/releases/tag/stable-v3.2.6) |
-| **Glide v3.2.10 (Latest / Under Development)** | Latest features & bug fixes (active development) | **[Download Glide-v3.2.10-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.10-signed.apk)** | [v3.2.10 Latest](https://github.com/Gautam577127/Glide-Updates/releases/latest) |
-
-> **Need the stable build?** Install **[Glide v3.2.6](https://github.com/Gautam577127/Glide-Updates/releases/download/stable-v3.2.6/Glide-v3.2.6-signed.apk)** (permanently kept in its own `stable-v3.2.6` release).  
-> **Want the latest features & bug fixes (under development)?** Install **[Glide v3.2.10](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.10-signed.apk)**.
+**[Download Glide-v3.2.10-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.10-signed.apk)**  
+Release page: **[https://github.com/Gautam577127/Glide-Updates/releases/latest](https://github.com/Gautam577127/Glide-Updates/releases/latest)** • Pinned backup: **[v3.2.10 Stable](https://github.com/Gautam577127/Glide-Updates/releases/tag/stable-v3.2.10)**
 
 | Detail | Value |
 | :--- | :--- |
-| **Latest Version** | `v3.2.10` (`versionCode 330`) |
+| **Version** | `v3.2.10` (`versionCode 330`) — **STABLE** |
 | **UI Build** | `#330` |
 | **Updated** | `2026-12-27` |
-| **Direct Latest APK** | [Glide-v3.2.10-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.10-signed.apk) |
-| **Latest APK SHA-256** | `bf781760c185c5259ca36b787bc3b42236170753a730079ec816e1412c7cb372` |
+| **Direct APK** | [Glide-v3.2.10-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.10-signed.apk) |
+| **APK SHA-256** | `bf781760c185c5259ca36b787bc3b42236170753a730079ec816e1412c7cb372` |
 
-### What's New in v3.2.10
-- Smart SHA-256 update detection: app now catches updated APKs & UI builds even when the build number is the same (zero update loops)
-- Fixed UI lag & sibling button splashing (removed global button transition, heavy lyrics mask-image & row :active bubbling)
-- Fixed timeline-seek lyrics sync (live sync while scrubbing + exact hand-to-hand jump on release), resume timestamp display & auto-reloading missing lyrics on Resync
-- Spotify Home now fetches & interleaves Latest Releases and Public Playlists directly from your added creators
-- Permanent 0:08 pause fix (512 KB pre-buffer, 16 KB first-packet delivery, BUFFERING_END auto-resume) & instant player button feedback
-- Automatic cleanup of old non-stable builds (keeps Stable Build v3.2.6 safe)
+### What's in Stable Release v3.2.10
+- Official Stable Release: Glide v3.2.10 (UI #330)
+- Smart SHA-256 update detection: catches updated APKs & UI builds even when the build number is the same (zero update loops)
+- Zero-lag UI & fixed sibling button splashing (removed global button transition, heavy lyrics mask-image & row :active bubbling)
+- Exact hand-to-hand timeline-seek lyrics sync, resume timestamp display & auto-reloading missing lyrics on Resync
+- Spotify Home shows Latest Releases & Public Playlists directly from your added creators + instant Taste (Optional) updates
+- Persistent notification media player, redesigned Media Controls with Inbuilt App Player settings, 512 KB pre-buffer & 16 KB first-packet streaming
 
 ---
 
-## Highlights
-- **Library & Streaming** — Device folders/playlists, fast online streaming, parallel 6-way downloads with HD art & lyrics, and local Spotify playlist snapshots.
-- **Creators & Home** — Up to 18 creators on Spotify Home with a dedicated **View All** catalog & optional Taste tab.
-- **Media Controls & Player** — Persistent notification media player plus customizable inbuilt mini-player & Now Playing controls.
-- **Visualizers, Lyrics & Themes** — Halo, Bars, Silk Wave & Pulse visualizers, tap-to-seek synced lyrics, 5-band EQ, and Solid/Glass finishes.
-- **Verified OTA** — RSA-2048 + SHA-256 manifest checks and release keystore pinning.
+## Features
+- **Offline & Online Playback** — Local folders, playlists, Liked Songs, and fast online streaming with 512 KB pre-buffer, 16 KB first-packet delivery, and automatic recovery.
+- **Spotify-Style Home & Creators** — Up to 18 creators on Home, **View All** catalog with live search, optional instant Taste chips, plus **Latest Releases** and **Public Playlists** from your creators.
+- **Synced Lyrics & Visualizers** — Hand-to-hand timeline-seek sync, reliable **Resync** reload, 4 studio visualizers (Halo, Bars, Silk Wave, Pulse), 5-band EQ, and speed control.
+- **Notification & Inbuilt Player Controls** — Persistent Quick Settings/lockscreen card plus customizable mini-player buttons, progress bar, `±10s` skip, remaining time, and auto-expand.
+- **Downloads & Smart Security** — Parallel 6-way downloads with HD art & lyrics, local Spotify playlist snapshots, RSA-2048 + SHA-256 verification, release keystore pinning, and same-build SHA-256 update detection.
 
 ---
 
 ## Install
-1. Pick **Stable ([v3.2.6](https://github.com/Gautam577127/Glide-Updates/releases/download/stable-v3.2.6/Glide-v3.2.6-signed.apk))** or **Latest / Under Development ([v3.2.10](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.10-signed.apk))** above on Android.
-2. Open the downloaded `.apk` and allow **"Install unknown apps"** if prompted.
-3. Future updates arrive inside **Settings → Updates & General**.
+1. Tap **[Download Glide-v3.2.10-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.10-signed.apk)** on your Android phone.
+2. Open the `.apk` file and allow **"Install unknown apps"** if prompted.
+3. Future updates arrive automatically inside **Settings → Updates & General**.
