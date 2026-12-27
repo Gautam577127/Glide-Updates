@@ -4,21 +4,26 @@ A modern, fast **offline + online Spotify-style Android music player** crafted b
 
 ---
 
-## Latest Release: **v3.2.4** (UI Build `#324`)
+## Latest Release: **v3.2.5** (UI Build `#325`)
 
-**[⬇️ Download Glide-v3.2.4-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.4-signed.apk)**  
+**[⬇️ Download Glide-v3.2.5-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.5-signed.apk)**  
 Or view the full release page: **[https://github.com/Gautam577127/Glide-Updates/releases/latest](https://github.com/Gautam577127/Glide-Updates/releases/latest)**
 
 | Detail | Value |
 | :--- | :--- |
-| **App Version** | `v3.2.4` (`versionCode 324`) |
-| **UI Build** | `#324` |
+| **App Version** | `v3.2.5` (`versionCode 325`) |
+| **UI Build** | `#325` |
 | **Updated** | `2026-12-27` |
-| **Direct APK** | [Glide-v3.2.4-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.4-signed.apk) |
-| **APK SHA-256** | `7ec71a9842309188e37ce6ce5747f03e304d8f98110fccbe927fbe7866259094` |
+| **Direct APK** | [Glide-v3.2.5-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.5-signed.apk) |
+| **APK SHA-256** | `bad068c1cb27c4f301c1d1c47bca579f69fa2e24b4ee5413d8d8e310d70c43a1` |
 
 ### What's New
-> Performance improvements and bug fixes.
+- Faster downloads with parallel 6-way bounded chunks, instant 256 KB first-byte start, live MB/s speed & concurrent metadata/artwork/lyrics fetching
+- Cleaner original-style downloads: strips YouTube junk from filenames/tags and upgrades low-res thumbs to crisp 600x600 album artwork
+- Redesigned visualizers (Halo, Bars, Silk Wave, Pulse) with artwork-adaptive colors, zero edge clipping & smooth spring-damped motion
+- Spotify Home redesigned with Made For You playlists, Your Creators & taste-ranked suggestions (removed generic 90s/English vibe clutter)
+- Hardened VISIONOS 1.04 streaming & LocalStreamProxy retry/range guards + 40-min cache TTL for maximum reliability
+- Final polish build v3.2.5 (includes all v3.2.4 0:08 pause & 0:00 timeline fixes, mini-player Previous button, and sticky drag-and-reorder)
 
 ---
 
@@ -33,6 +38,6 @@ Or view the full release page: **[https://github.com/Gautam577127/Glide-Updates/
 ---
 
 ## How to Install (Friends & New Users)
-1. Tap the **[Download Glide-v3.2.4-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.4-signed.apk)** link above on your Android phone.
+1. Tap the **[Download Glide-v3.2.5-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.5-signed.apk)** link above on your Android phone.
 2. Open the downloaded `.apk` file (allow **"Install unknown apps"** for your browser if prompted).
 3. Once installed, **Glide** automatically checks this channel for future updates inside **Settings → Updates**.
