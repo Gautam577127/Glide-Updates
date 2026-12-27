@@ -9,21 +9,26 @@ Offline + online Android music player by **Gautam Yadav** — synced lyrics, stu
 | Build | Best For | Direct Download | Release Page |
 | :--- | :--- | :--- | :--- |
 | **Glide v3.2.6 (Stable)** | Recommended for everyday reliable use | **[Download Glide-v3.2.6-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/stable-v3.2.6/Glide-v3.2.6-signed.apk)** | [v3.2.6 Stable](https://github.com/Gautam577127/Glide-Updates/releases/tag/stable-v3.2.6) |
-| **Glide v3.2.9 (Latest / Under Development)** | Latest features & bug fixes (active development) | **[Download Glide-v3.2.9-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.9-signed.apk)** | [v3.2.9 Latest](https://github.com/Gautam577127/Glide-Updates/releases/latest) |
+| **Glide v3.2.10 (Latest / Under Development)** | Latest features & bug fixes (active development) | **[Download Glide-v3.2.10-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.10-signed.apk)** | [v3.2.10 Latest](https://github.com/Gautam577127/Glide-Updates/releases/latest) |
 
 > **Need the stable build?** Install **[Glide v3.2.6](https://github.com/Gautam577127/Glide-Updates/releases/download/stable-v3.2.6/Glide-v3.2.6-signed.apk)** (permanently kept in its own `stable-v3.2.6` release).  
-> **Want the latest features & bug fixes (under development)?** Install **[Glide v3.2.9](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.9-signed.apk)**.
+> **Want the latest features & bug fixes (under development)?** Install **[Glide v3.2.10](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.10-signed.apk)**.
 
 | Detail | Value |
 | :--- | :--- |
-| **Latest Version** | `v3.2.9` (`versionCode 329`) |
-| **UI Build** | `#329` |
+| **Latest Version** | `v3.2.10` (`versionCode 330`) |
+| **UI Build** | `#330` |
 | **Updated** | `2026-12-27` |
-| **Direct Latest APK** | [Glide-v3.2.9-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.9-signed.apk) |
-| **Latest APK SHA-256** | `f2115b694d3cf8e4e194bd9cfbb2f06443532a3b99aac2c2bfd1a9b4e196d1c3` |
+| **Direct Latest APK** | [Glide-v3.2.10-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.10-signed.apk) |
+| **Latest APK SHA-256** | `bf781760c185c5259ca36b787bc3b42236170753a730079ec816e1412c7cb372` |
 
-### What's New in v3.2.9
-> Performance improvements and bug fixes.
+### What's New in v3.2.10
+- Smart SHA-256 update detection: app now catches updated APKs & UI builds even when the build number is the same (zero update loops)
+- Fixed UI lag & sibling button splashing (removed global button transition, heavy lyrics mask-image & row :active bubbling)
+- Fixed timeline-seek lyrics sync (live sync while scrubbing + exact hand-to-hand jump on release), resume timestamp display & auto-reloading missing lyrics on Resync
+- Spotify Home now fetches & interleaves Latest Releases and Public Playlists directly from your added creators
+- Permanent 0:08 pause fix (512 KB pre-buffer, 16 KB first-packet delivery, BUFFERING_END auto-resume) & instant player button feedback
+- Automatic cleanup of old non-stable builds (keeps Stable Build v3.2.6 safe)
 
 ---
 
@@ -37,6 +42,6 @@ Offline + online Android music player by **Gautam Yadav** — synced lyrics, stu
 ---
 
 ## Install
-1. Pick **Stable ([v3.2.6](https://github.com/Gautam577127/Glide-Updates/releases/download/stable-v3.2.6/Glide-v3.2.6-signed.apk))** or **Latest / Under Development ([v3.2.9](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.9-signed.apk))** above on Android.
+1. Pick **Stable ([v3.2.6](https://github.com/Gautam577127/Glide-Updates/releases/download/stable-v3.2.6/Glide-v3.2.6-signed.apk))** or **Latest / Under Development ([v3.2.10](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.10-signed.apk))** above on Android.
 2. Open the downloaded `.apk` and allow **"Install unknown apps"** if prompted.
 3. Future updates arrive inside **Settings → Updates & General**.
