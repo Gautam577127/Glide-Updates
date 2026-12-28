@@ -15,14 +15,13 @@ Release page: **[https://github.com/Gautam577127/Glide-Updates/releases/latest](
 | **UI Build** | `#330` |
 | **Updated** | `2026-12-28` |
 | **Direct APK** | [Glide-v3.2.10-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.10-signed.apk) |
-| **APK SHA-256** | `1cead1f42a782e691aeabba3b2c4b826fb68ded4866672a17d308124dbdc6c4d` |
+| **APK SHA-256** | `e23523a34a1d534496740353bdd23d490ba4a83bbc16e946e9f1882507b27033` |
 
 ### What's in Stable Release v3.2.10
-- Auto-upgrade downloaded songs: Liked Songs automatically updates from online to offline the moment a song finishes downloading, and playing any downloaded song from Liked Songs, Spotify, Search, or queues plays the local offline copy
-- Simplified Settings → Updates page: removed technical security jargon (RSA/Zip-Bomb/Key Pin) to show only update status, actions, and What's New
-- Instant notification media controls (Intent.FLAG_RECEIVER_FOREGROUND + synchronous dispatch + cached IPC checks)
-- Permanent Android 11 Go Edition / Realme UI notification self-heal & MediaControlReceiver resurrection
-- Unified Liked Songs online+offline queue & accurate subtitle, fixed Song vs creator-name metadata glitch, +300ms lyrics lead time & fixed -0.2s/+0.2s nudge buttons, and Like-button scroll fix
+- Auto-upgrade downloaded songs: Liked Songs updates from online to offline automatically, and playing any downloaded song plays the local offline copy across all views and queues
+- Fixed edge cases in like migration (no ghost online likes on toggle, older-APK fallback preserves likes, local URI guard in mixed queue, consistent online URIs, lyrics position reset on offline track switch)
+- Clean Settings → Updates page showing only update status, actions, and What's New
+- Instant notification controls (FLAG_RECEIVER_FOREGROUND + synchronous dispatch), Android 11 Go Edition notification self-heal, MediaControlReceiver resurrection, Song metadata fix, and +300ms lyrics timing with fixed -0.2s/+0.2s nudge buttons
 
 ---
 
