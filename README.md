@@ -12,10 +12,10 @@ Release page: **[https://github.com/Gautam577127/Glide-Updates/releases/latest](
 | Detail | Value |
 | :--- | :--- |
 | **Version** | `v3.2.10` (`versionCode 330`) — **STABLE** |
-| **UI Build** | `#332` |
+| **UI Build** | `#333` |
 | **Updated** | `2026-12-28` |
 | **Direct APK** | [Glide-v3.2.10-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.10-signed.apk) |
-| **APK SHA-256** | `0fa00c3c7d8c1d916e791aeb95231244cbe426862c608b7c1360e2a6ea76b5e2` |
+| **APK SHA-256** | `0fedeacd27d744c6ad10080b71d5ca293307f16a727a733a449a8fcb14646e81` |
 
 ### What's in Stable Release v3.2.10
 > Performance improvements and bug fixes.
