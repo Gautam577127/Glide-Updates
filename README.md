@@ -12,18 +12,13 @@ Release page: **[https://github.com/Gautam577127/Glide-Updates/releases/latest](
 | Detail | Value |
 | :--- | :--- |
 | **Version** | `v3.2.10` (`versionCode 330`) — **STABLE** |
-| **UI Build** | `#330` |
-| **Updated** | `2026-12-27` |
+| **UI Build** | `#331` |
+| **Updated** | `2026-12-28` |
 | **Direct APK** | [Glide-v3.2.10-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.10-signed.apk) |
-| **APK SHA-256** | `bf781760c185c5259ca36b787bc3b42236170753a730079ec816e1412c7cb372` |
+| **APK SHA-256** | `6fbcedc829d6fd5cd3fe2e1db40bb0e2f8d2cd841518f8dc7abe20db08eca194` |
 
 ### What's in Stable Release v3.2.10
-- Official Stable Release: Glide v3.2.10 (UI #330)
-- Smart SHA-256 update detection: catches updated APKs & UI builds even when the build number is the same (zero update loops)
-- Zero-lag UI & fixed sibling button splashing (removed global button transition, heavy lyrics mask-image & row :active bubbling)
-- Exact hand-to-hand timeline-seek lyrics sync, resume timestamp display & auto-reloading missing lyrics on Resync
-- Spotify Home shows Latest Releases & Public Playlists directly from your added creators + instant Taste (Optional) updates
-- Persistent notification media player, redesigned Media Controls with Inbuilt App Player settings, 512 KB pre-buffer & 16 KB first-packet streaming
+> Performance improvements and bug fixes.
 
 ---
 
