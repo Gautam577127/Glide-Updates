@@ -15,11 +15,14 @@ Release page: **[https://github.com/Gautam577127/Glide-Updates/releases/latest](
 | **UI Build** | `#330` |
 | **Updated** | `2026-12-28` |
 | **Direct APK** | [Glide-v3.2.10-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2.10-signed.apk) |
-| **APK SHA-256** | `b95c959065b031b18c486c3ef59ddd06cfd6103ae4132e2ddad9aa4778db59ca` |
+| **APK SHA-256** | `1cead1f42a782e691aeabba3b2c4b826fb68ded4866672a17d308124dbdc6c4d` |
 
 ### What's in Stable Release v3.2.10
-- Instant notification media button response: added Intent.FLAG_RECEIVER_FOREGROUND (high-priority broadcast queue), synchronous main-thread dispatch, and cached channel/active-notification IPC checks to eliminate the ~3s lag on Android 8–15 / Realme Go Edition
-- Includes updated Liked Songs subtitle & unified online+offline queue, preserved videoId/glide-online:// URIs, +300ms lyrics timing & fixed -0.2s/+0.2s nudge buttons, Android 11 Go Edition notification self-heal, Song metadata fix, and Like-button scroll fix
+- Auto-upgrade downloaded songs: Liked Songs automatically updates from online to offline the moment a song finishes downloading, and playing any downloaded song from Liked Songs, Spotify, Search, or queues plays the local offline copy
+- Simplified Settings → Updates page: removed technical security jargon (RSA/Zip-Bomb/Key Pin) to show only update status, actions, and What's New
+- Instant notification media controls (Intent.FLAG_RECEIVER_FOREGROUND + synchronous dispatch + cached IPC checks)
+- Permanent Android 11 Go Edition / Realme UI notification self-heal & MediaControlReceiver resurrection
+- Unified Liked Songs online+offline queue & accurate subtitle, fixed Song vs creator-name metadata glitch, +300ms lyrics lead time & fixed -0.2s/+0.2s nudge buttons, and Like-button scroll fix
 
 ---
 
