@@ -15,16 +15,15 @@ Release page: **[https://github.com/Gautam577127/Glide-Updates/releases/latest](
 | **UI Build** | `#340` |
 | **Updated** | `2026-12-29` |
 | **Direct APK** | [Glide-v3.1-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.1-signed.apk) |
-| **APK SHA-256** | `4b65f620ee11556da87395ad6ee0cd5c495067a7b971fe0517772550f62bd792` |
+| **APK SHA-256** | `2fa6e19fe116031b611ef4f5f8abf0ec9891076f0166a00fd0bfc14478153429` |
 
 ### What's in Stable Release v3.1
 - Glide v3.1 (Build #340) — Main Stable Release
-- Permanent Android 8–15 notification media control persistence (stays alive while playing or paused even after closing from Recents; closes cleanly on X or Force Stop)
-- Zero-splash, zero-lag isolated touch UI (capture-phase leaf-only press state, zero sibling button splash, zero heavy blur stalls, compositor-only glow animation)
-- Upgraded beat-reactive multi-color visualizers (Halo, Bars, Silk Wave, Pulse) with 3-color album-art extraction, Aurora mode, and fixed Halo-on-Wave startup sync
-- Frosted dark Lyrics -0.2s/+0.2s timing bar with smooth container auto-scroll and Resync reload
-- Motion tab removed, clean Settings & About Glide overview, full SpotLite to Glide rebrand
-- Update changes text now clears automatically once you are on the latest build
+- Fixed online playback in mixed Spotify playlists/albums containing downloaded songs (previously dropped online songs and played only the saved track with Queue = 1)
+- Unified online/offline track detection across Spotify playlists, search, creators, queue, likes, and Home library
+- Hardened playList() & playMixedTracks() queue index mapping so tapping any online or offline song always plays that exact track with full Up Next queue
+- Permanent Android 8–15 notification media control persistence (closes cleanly on X or Force Stop)
+- Zero-splash, zero-lag isolated touch UI, beat-reactive multi-color visualizers, frosted Lyrics nudge bar, and auto-cleared update changes text after updating
 
 ---
 
