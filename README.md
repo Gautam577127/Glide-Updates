@@ -15,7 +15,7 @@ Release page: **[https://github.com/Gautam577127/Glide-Updates/releases/latest](
 | **UI Build** | `#340` |
 | **Updated** | `2026-12-29` |
 | **Direct APK** | [Glide-v3.1-signed.apk](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.1-signed.apk) |
-| **APK SHA-256** | `1f8c9bdc9ff405a45516c37c8cc5ab65c42bfd7b775425735eb80d9335fdbe6c` |
+| **APK SHA-256** | `4b65f620ee11556da87395ad6ee0cd5c495067a7b971fe0517772550f62bd792` |
 
 ### What's in Stable Release v3.1
 - Glide v3.1 (Build #340) — Main Stable Release
@@ -24,6 +24,7 @@ Release page: **[https://github.com/Gautam577127/Glide-Updates/releases/latest](
 - Upgraded beat-reactive multi-color visualizers (Halo, Bars, Silk Wave, Pulse) with 3-color album-art extraction, Aurora mode, and fixed Halo-on-Wave startup sync
 - Frosted dark Lyrics -0.2s/+0.2s timing bar with smooth container auto-scroll and Resync reload
 - Motion tab removed, clean Settings & About Glide overview, full SpotLite to Glide rebrand
+- Update changes text now clears automatically once you are on the latest build
 
 ---
 
