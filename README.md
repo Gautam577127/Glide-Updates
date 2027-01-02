@@ -5,7 +5,7 @@
 **Fast, clean & ad-free offline and online music player by Gautam Yadav**
 
 [![Stable](https://img.shields.io/badge/Stable-v3.3.1-1ED760?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Gautam577127/Glide-Updates/releases/tag/latest-ota)
-[![Advanced Beta](https://img.shields.io/badge/Advanced%20Beta-v4.1.2-FA2D48?style=for-the-badge&logo=applemusic&logoColor=white)](https://github.com/Gautam577127/Glide-Updates/releases/tag/beta-ota)
+[![Advanced Beta](https://img.shields.io/badge/Advanced%20Beta-v4.1.3-FA2D48?style=for-the-badge&logo=applemusic&logoColor=white)](https://github.com/Gautam577127/Glide-Updates/releases/tag/beta-ota)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#installation--updates)
 [![Privacy](https://img.shields.io/badge/Tracking-None-0A84FF?style=for-the-badge&logo=shield&logoColor=white)](#privacy)
 
@@ -20,16 +20,16 @@
 | Version | Type | Size | Android | Link |
 | :--- | :---: | :---: | :---: | :---: |
 | **🟢 Glide v3.3.1** | Stable | `3.2 MB` | 8.0+ | [⬇️ Download APK](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.3.1-signed.apk) · [Notes](https://github.com/Gautam577127/Glide-Updates/releases/tag/latest-ota) |
-| **🔴 Glide Advanced v4.1.2** | Beta | `68.3 MB` | 8.0+ | [⬇️ Download APK](https://github.com/Gautam577127/Glide-Updates/releases/download/beta-ota/Glide-Advanced-v4.1.2-signed.apk) · [Notes](https://github.com/Gautam577127/Glide-Updates/releases/tag/beta-ota) |
+| **🔴 Glide Advanced v4.1.3** | Beta | `68.3 MB` | 8.0+ | [⬇️ Download APK](https://github.com/Gautam577127/Glide-Updates/releases/download/beta-ota/Glide-Advanced-v4.1.3-signed.apk) · [Notes](https://github.com/Gautam577127/Glide-Updates/releases/tag/beta-ota) |
 
 > - Choose **Glide v3.3.1 (Stable)** if you want a super-light, simple everyday player.
-> - Choose **Glide Advanced v4.1.2 (Beta)** if you want the **Apple Music–style** design, pro audio tuning, automatic intro/outro cutting, and extra smart features.
+> - Choose **Glide Advanced v4.1.3 (Beta)** if you want the **Apple Music–style** design, pro audio tuning, automatic intro/outro cutting, and extra smart features.
 
 ---
 
 ## ⚖️ Stable vs Advanced
 
-| Feature | 🟢 Glide v3.3.1 | 🔴 Glide Advanced v4.1.2 |
+| Feature | 🟢 Glide v3.3.1 | 🔴 Glide Advanced v4.1.3 |
 | :--- | :---: | :---: |
 | **📦 App Size** | `3.2 MB` *(Ultra-light)* | `68.3 MB` *(Full engine)* |
 | **🎨 Design & Profiles** | Midnight & Accent Themes | **Apple Music *(default)***, Spotify, YouTube Music, Glide Studio + Custom Editor |
@@ -49,12 +49,12 @@
 
 ---
 
-## ✨ What’s New in Glide Advanced v4.1.2
+## ✨ What’s New in Glide Advanced v4.1.3
 
-- **🎤 Permanent Lyrics Sync Fix:** Fixed the LRCLIB `null` bug, eliminated the 200-line animator storm, snapped lyrics instantly on seek/tab switch, healed stuck offsets, and tightened matching to `±8s`.
-- **🎚️ Dual-Deck Crossfade & DSP Stability:** Per-deck ownership prevents DSP drops/crackling, fixed ExoPlayer `2.5s` seek freeze, and fixed `Pulse` visualizer mode sync.
-- **⚡ Long-Session Reliability:** Eliminated the `512 KB/song` proxy memory leak, hardened Smart Cache atomic writes, added low-RAM trimming, and fixed headset Play & Wi-Fi↔Cellular recovery.
-- **🔍 Instant Search & Exact Artwork:** Top Result accuracy (*Dilbar*, *Kesariya*, *remix*, *Post Malone*), real online cover preservation (*Pal Pal*), and reliable playlist artwork.
+- **🎧 Ear-Safe 4D / 8D / 16D Surround Orbit:** Fixed blank earbud irritation with minimum ear floors (`42–60%`), centered sub-bass, and real Haas/ITD micro-delay — combinable with `Slow+Rev` or `Lofi`.
+- **📶 Polite Wi-Fi Requests:** Cut home-feed burst from `33 → ~6` queries (`30-min` cache) to prevent Google IP `HTTP 403` rate-limits.
+- **🪟 Scrollable Opaque Update Dialogs:** Long notes scroll smoothly with buttons always visible.
+- **🎤 Lyrics & Stability (`v4.1.2`):** Fixed LRCLIB `null` lyrics bug, permanent lyrics sync, dual-deck DSP ownership, and `512 KB/song` RAM leak.
 
 ---
 
@@ -83,7 +83,7 @@ Made with ❤️ by **Gautam Yadav** · [Stable Releases](https://github.com/Gau
 
 ---
 
-## What's New in Glide Advanced v4.1.2 (#416)
+## What's New in Glide Advanced v4.1.3 (#417)
 
 ### Lyrics Sync & Visualizer Fixes
 - Fixed LRCLIB JSON `null` lyrics bug so songs find real karaoke timestamps instead of displaying `null`
