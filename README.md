@@ -5,7 +5,7 @@
 **Fast, clean & ad-free offline and online music player by Gautam Yadav**
 
 [![Stable](https://img.shields.io/badge/Stable-v3.3.1-1ED760?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Gautam577127/Glide-Updates/releases/tag/latest-ota)
-[![Advanced Beta](https://img.shields.io/badge/Advanced%20Beta-v4.1.6-FA2D48?style=for-the-badge&logo=applemusic&logoColor=white)](https://github.com/Gautam577127/Glide-Updates/releases/tag/beta-ota)
+[![Advanced Beta](https://img.shields.io/badge/Advanced%20Beta-v4.1.7-FA2D48?style=for-the-badge&logo=applemusic&logoColor=white)](https://github.com/Gautam577127/Glide-Updates/releases/tag/beta-ota)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#installation--updates)
 [![Privacy](https://img.shields.io/badge/Tracking-None-0A84FF?style=for-the-badge&logo=shield&logoColor=white)](#privacy)
 
@@ -20,16 +20,16 @@
 | Version | Type | Size | Android | Link |
 | :--- | :---: | :---: | :---: | :---: |
 | **🟢 Glide v3.3.1** | Stable | `3.2 MB` | 8.0+ | [⬇️ Download APK](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.3.1-signed.apk) · [Notes](https://github.com/Gautam577127/Glide-Updates/releases/tag/latest-ota) |
-| **🔴 Glide Advanced v4.1.6** | Beta | `68.3 MB` | 8.0+ | [⬇️ Download APK](https://github.com/Gautam577127/Glide-Updates/releases/download/beta-ota/Glide-Advanced-v4.1.6-signed.apk) · [Notes](https://github.com/Gautam577127/Glide-Updates/releases/tag/beta-ota) |
+| **🔴 Glide Advanced v4.1.7** | Beta | `68.3 MB` | 8.0+ | [⬇️ Download APK](https://github.com/Gautam577127/Glide-Updates/releases/download/beta-ota/Glide-Advanced-v4.1.7-signed.apk) · [Notes](https://github.com/Gautam577127/Glide-Updates/releases/tag/beta-ota) |
 
 > - Choose **Glide v3.3.1 (Stable)** if you want a super-light, simple everyday player.
-> - Choose **Glide Advanced v4.1.6 (Beta)** if you want the **Apple Music–style** design, pro audio tuning, automatic intro/outro cutting, and extra smart features.
+> - Choose **Glide Advanced v4.1.7 (Beta)** if you want the **Apple Music–style** design, pro audio tuning, automatic intro/outro cutting, and extra smart features.
 
 ---
 
 ## ⚖️ Stable vs Advanced
 
-| Feature | 🟢 Glide v3.3.1 | 🔴 Glide Advanced v4.1.6 |
+| Feature | 🟢 Glide v3.3.1 | 🔴 Glide Advanced v4.1.7 |
 | :--- | :---: | :---: |
 | **📦 App Size** | `3.2 MB` *(Ultra-light)* | `68.3 MB` *(Full engine)* |
 | **🎨 Design & Profiles** | Midnight & Accent Themes | **Apple Music *(default)***, Spotify, YouTube Music, Glide Studio + Custom Editor |
@@ -49,7 +49,7 @@
 
 ---
 
-## ✨ What’s New in Glide Advanced v4.1.6
+## ✨ What’s New in Glide Advanced v4.1.7
 
 - **🎧 Ear-Safe 4D / 8D / 16D Surround Orbit:** Fixed blank earbud irritation with minimum ear floors (`42–60%`), centered sub-bass, and real Haas/ITD micro-delay — combinable with `Slow+Rev` or `Lofi`.
 - **📶 Polite Wi-Fi Requests:** Cut home-feed burst from `33 → ~6` queries (`30-min` cache) to prevent Google IP `HTTP 403` rate-limits.
@@ -83,12 +83,13 @@ Made with ❤️ by **Gautam Yadav** · [Stable Releases](https://github.com/Gau
 
 ---
 
-## What's New in Glide Advanced v4.1.6 (#420)
+## What's New in Glide Advanced v4.1.7 (#421)
 
 ### Highlights
-- **Faster In-App Updates (4× Parallel Download):** 4 concurrent HTTP `Range` streams + live `MB/s` speed indicator with automatic single-stream fallback → `Settings → About → Check for Updates`
-- **Smaller Phone APK (`51.5 MB` vs `68.4 MB`):** Removed PC-emulator-only `x86_64` binaries while keeping full `arm64-v8a` & `armeabi-v7a` phone support (zero feature loss)
-- **Includes v4.1.5:** 3-tier Ringtone/Clip Preview (auto-stops on Home/close), 1-tap `Reset FX`, safer Storage Cleaner (`±8s`), clamped Floating Lyrics & double-tap guards across all tools
+- **Redesigned ALL Context Menus (`⋮`):** Modern solid action sheets with rounded vector icon badges, circular `×` close button, card rows, right chevrons, danger styling & spring press feedback → `Any Song / Playlist / Folder / Now Playing → ⋮`
+- **Fixed Long-Press Multi-Select Checkbox Glitch:** Custom circular checkmark badges everywhere (zero recycle flicker, zero jump on scroll) + auto-scroll clear of the bottom selection bar
+- **Zero Stock Dialogs Left:** Replaced the last `AlertDialog` (Crash Report viewer) with a matching Glide dialog
+- **Includes v4.1.6 & v4.1.5:** 4× parallel updater (`51.5 MB` phone APK, no `x86_64`), 3-tier Ringtone/Clip Preview, 1-tap `Reset FX` & all-tool edge-case guards
 
 ### Sound & FX — Where to Find
 - **4D / 8D / 16D Ear-Safe Surround Orbit** → `Now Playing → FX`
