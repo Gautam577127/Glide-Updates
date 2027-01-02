@@ -5,7 +5,7 @@
 **Fast, clean & ad-free offline and online music player by Gautam Yadav**
 
 [![Stable](https://img.shields.io/badge/Stable-v3.3.1-1ED760?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Gautam577127/Glide-Updates/releases/tag/latest-ota)
-[![Advanced Beta](https://img.shields.io/badge/Advanced%20Beta-v4.1.4-FA2D48?style=for-the-badge&logo=applemusic&logoColor=white)](https://github.com/Gautam577127/Glide-Updates/releases/tag/beta-ota)
+[![Advanced Beta](https://img.shields.io/badge/Advanced%20Beta-v4.1.5-FA2D48?style=for-the-badge&logo=applemusic&logoColor=white)](https://github.com/Gautam577127/Glide-Updates/releases/tag/beta-ota)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#installation--updates)
 [![Privacy](https://img.shields.io/badge/Tracking-None-0A84FF?style=for-the-badge&logo=shield&logoColor=white)](#privacy)
 
@@ -20,16 +20,16 @@
 | Version | Type | Size | Android | Link |
 | :--- | :---: | :---: | :---: | :---: |
 | **🟢 Glide v3.3.1** | Stable | `3.2 MB` | 8.0+ | [⬇️ Download APK](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.3.1-signed.apk) · [Notes](https://github.com/Gautam577127/Glide-Updates/releases/tag/latest-ota) |
-| **🔴 Glide Advanced v4.1.4** | Beta | `68.3 MB` | 8.0+ | [⬇️ Download APK](https://github.com/Gautam577127/Glide-Updates/releases/download/beta-ota/Glide-Advanced-v4.1.4-signed.apk) · [Notes](https://github.com/Gautam577127/Glide-Updates/releases/tag/beta-ota) |
+| **🔴 Glide Advanced v4.1.5** | Beta | `68.3 MB` | 8.0+ | [⬇️ Download APK](https://github.com/Gautam577127/Glide-Updates/releases/download/beta-ota/Glide-Advanced-v4.1.5-signed.apk) · [Notes](https://github.com/Gautam577127/Glide-Updates/releases/tag/beta-ota) |
 
 > - Choose **Glide v3.3.1 (Stable)** if you want a super-light, simple everyday player.
-> - Choose **Glide Advanced v4.1.4 (Beta)** if you want the **Apple Music–style** design, pro audio tuning, automatic intro/outro cutting, and extra smart features.
+> - Choose **Glide Advanced v4.1.5 (Beta)** if you want the **Apple Music–style** design, pro audio tuning, automatic intro/outro cutting, and extra smart features.
 
 ---
 
 ## ⚖️ Stable vs Advanced
 
-| Feature | 🟢 Glide v3.3.1 | 🔴 Glide Advanced v4.1.4 |
+| Feature | 🟢 Glide v3.3.1 | 🔴 Glide Advanced v4.1.5 |
 | :--- | :---: | :---: |
 | **📦 App Size** | `3.2 MB` *(Ultra-light)* | `68.3 MB` *(Full engine)* |
 | **🎨 Design & Profiles** | Midnight & Accent Themes | **Apple Music *(default)***, Spotify, YouTube Music, Glide Studio + Custom Editor |
@@ -49,7 +49,7 @@
 
 ---
 
-## ✨ What’s New in Glide Advanced v4.1.4
+## ✨ What’s New in Glide Advanced v4.1.5
 
 - **🎧 Ear-Safe 4D / 8D / 16D Surround Orbit:** Fixed blank earbud irritation with minimum ear floors (`42–60%`), centered sub-bass, and real Haas/ITD micro-delay — combinable with `Slow+Rev` or `Lofi`.
 - **📶 Polite Wi-Fi Requests:** Cut home-feed burst from `33 → ~6` queries (`30-min` cache) to prevent Google IP `HTTP 403` rate-limits.
@@ -83,11 +83,15 @@ Made with ❤️ by **Gautam Yadav** · [Stable Releases](https://github.com/Gau
 
 ---
 
-## What's New in Glide Advanced v4.1.4 (#418)
+## What's New in Glide Advanced v4.1.5 (#419)
 
 ### Highlights
-- Clean, minimal **About** page (removed technical diagnostics & moved **Check for Updates** to the top)
-- Every feature note now shows the exact place to open it
+- **Fixed Ringtone & Clip Preview** with a 3-tier engine (direct URI → file descriptor → FFmpeg fallback) — works even when main player is paused, stopped, or playing another song → `Offline Song → ⋮ → Cut Clip / Ringtone`
+- **Auto-Stop & Smooth Re-Seek:** Preview auto-stops on end point, Home/app switch, or audio focus loss, and re-seeks smoothly with sliders & `15s / 25s / 30s` presets
+- **All-Tools Edge-Case Hardening:** Double-tap, null-state, deleted-file & lifecycle guards across Storage Cleaner, Lyrics Card, Download Queue, Download Studio, Listening Timeline, Playlist Cover Studio, Sound FX & Floating Lyrics
+- **Sound FX `Reset FX` Button:** One-tap reset + synced `Sing` mode slider → `Now Playing → FX`
+- **Safer Storage Cleaner:** `±8s` duplicate check (keeps Remix/Acoustic versions safe) & active cache protection
+- **Floating Mini-Lyrics:** Clamped inside screen bounds with exact overlay permission prompt
 
 ### Sound & FX — Where to Find
 - **4D / 8D / 16D Ear-Safe Surround Orbit** → `Now Playing → FX`
