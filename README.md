@@ -6,12 +6,12 @@ Offline & online music player for Android by **Gautam Yadav**.
 
 ## Downloads
 
-### Stable — Glide v3.2
+### Stable — Glide v3.3
 Recommended for everyday listening.
-- **[Download Glide v3.2 APK](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.2-signed.apk)** • [Release Notes](https://github.com/Gautam577127/Glide-Updates/releases/tag/latest-ota)
+- **[Download Glide v3.3 APK](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.3-signed.apk)** • [Release Notes](https://github.com/Gautam577127/Glide-Updates/releases/tag/latest-ota)
 
 ### Beta / Experimental — Glide Advanced v4.0
-> Installs side-by-side with Stable. For a reliable everyday experience, use **Glide v3.2 (Stable)** above.
+> Installs side-by-side with Stable. For a reliable everyday experience, use **Glide v3.3 (Stable)** above.
 
 - **[Download Glide Advanced v4.0 (Beta) APK](https://github.com/Gautam577127/Glide-Updates/releases/download/beta-ota/Glide-Advanced-v4.0-signed.apk)** • [Release Notes](https://github.com/Gautam577127/Glide-Updates/releases/tag/beta-ota)
 
@@ -19,7 +19,7 @@ Recommended for everyday listening.
 
 ## Features
 
-**Stable (Glide v3.2)**
+**Stable (Glide v3.3)**
 - Offline & Online Library (Folders, Playlists, Liked Songs, Artists)
 - Online Music Discovery, Search & Downloads with Cover Art and Metadata
 - Synced Lyrics, Visualizers (Halo, Bars, Silk Wave, Pulse) & 5-Band EQ
