@@ -5,7 +5,7 @@
 **Fast, clean & ad-free offline and online music player by Gautam Yadav**
 
 [![Stable](https://img.shields.io/badge/Stable-v3.3-1ED760?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Gautam577127/Glide-Updates/releases/tag/latest-ota)
-[![Advanced Beta](https://img.shields.io/badge/Advanced%20Beta-v4.1-FA2D48?style=for-the-badge&logo=applemusic&logoColor=white)](https://github.com/Gautam577127/Glide-Updates/releases/tag/beta-ota)
+[![Advanced Beta](https://img.shields.io/badge/Advanced%20Beta-v4.1.1-FA2D48?style=for-the-badge&logo=applemusic&logoColor=white)](https://github.com/Gautam577127/Glide-Updates/releases/tag/beta-ota)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#installation--updates)
 [![Privacy](https://img.shields.io/badge/Tracking-None-0A84FF?style=for-the-badge&logo=shield&logoColor=white)](#privacy)
 
@@ -20,16 +20,16 @@
 | Version | Type | Size | Android | Link |
 | :--- | :---: | :---: | :---: | :---: |
 | **🟢 Glide v3.3** | Stable | `3.2 MB` | 8.0+ | [⬇️ Download APK](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.3-signed.apk) · [Notes](https://github.com/Gautam577127/Glide-Updates/releases/tag/latest-ota) |
-| **🔴 Glide Advanced v4.1** | Beta | `68.3 MB` | 8.0+ | [⬇️ Download APK](https://github.com/Gautam577127/Glide-Updates/releases/download/beta-ota/Glide-Advanced-v4.1-signed.apk) · [Notes](https://github.com/Gautam577127/Glide-Updates/releases/tag/beta-ota) |
+| **🔴 Glide Advanced v4.1.1** | Beta | `68.3 MB` | 8.0+ | [⬇️ Download APK](https://github.com/Gautam577127/Glide-Updates/releases/download/beta-ota/Glide-Advanced-v4.1.1-signed.apk) · [Notes](https://github.com/Gautam577127/Glide-Updates/releases/tag/beta-ota) |
 
 > - Choose **Glide v3.3 (Stable)** if you want a super-light, simple everyday player.
-> - Choose **Glide Advanced v4.1 (Beta)** if you want the **Apple Music–style** design, pro audio tuning, automatic intro/outro cutting, and extra smart features.
+> - Choose **Glide Advanced v4.1.1 (Beta)** if you want the **Apple Music–style** design, pro audio tuning, automatic intro/outro cutting, and extra smart features.
 
 ---
 
 ## ⚖️ Stable vs Advanced
 
-| Feature | 🟢 Glide v3.3 | 🔴 Glide Advanced v4.1 |
+| Feature | 🟢 Glide v3.3 | 🔴 Glide Advanced v4.1.1 |
 | :--- | :---: | :---: |
 | **📦 App Size** | `3.2 MB` *(Ultra-light)* | `68.3 MB` *(Full engine)* |
 | **🎨 Design & Profiles** | Midnight & Accent Themes | **Apple Music *(default)***, Spotify, YouTube Music, Glide Studio + Custom Editor |
@@ -49,13 +49,13 @@
 
 ---
 
-## ✨ What’s New in Glide Advanced v4.1
+## ✨ What’s New in Glide Advanced v4.1.1
 
-- **🍎 Apple Music Default Look:** Opens with the sleek Apple Music profile — switch anytime to Spotify, YouTube Music, Glide Studio, or your own custom look.
-- **🔊 Upgraded Audio Engine:** Richer 10-band EQ presets *(Flat, Bass Boost, Pop, Rock, Hip-Hop, Vocal, Electronic, Acoustic, Late Night)*, Bass Boost, Stereo Width, balanced volume, and live beat-reactive visualizers.
-- **⚡ Faster Playback & Fixed Pause/Play:** Instant seeking on Wi-Fi and smooth resume with zero timeline jump-back.
-- **✂️ Smart Intro/Outro Cutting:** Automatically detects and cleanly removes branded intros and long outros, with a live **`Updating Songs`** log showing what was trimmed or already clean.
-- **📦 Smaller Download:** Reduced from **`141 MB` → `68.3 MB`** with all features intact.
+- **⚡ Instant Streams & Search:** Restored chunked pre-warming, fixed the home-feed startup flood, and matched Glide Original's Top Result ranking (*Dilbar*, *Kesariya*, artists & playlists).
+- **🖼️ Exact Artwork Everywhere:** Downloads keep the real online cover (fixing mismatches like *Pal Pal* by Afusic) and playlist covers load reliably.
+- **🎉 Auto What's New Popup:** One-time post-update changelog dialog plus clean sectioned notes inside **Settings → About**.
+- **🎨 Solid Opaque UI:** Every dialog, sheet & dropdown renders cleanly with zero bleed-through.
+- **🔊 Pro Audio & 14 Flagship Features:** Vocal Remover, Slowed+Reverb/Lofi/8D, Spatial 3D Stage, Gapless Crossfade, Per-Device Audio Profiles, Lyrics Cards, Floating Mini-Lyrics, Lossless Clip Cutter, Download Queue & more.
 
 ---
 
@@ -84,7 +84,16 @@ Made with ❤️ by **Gautam Yadav** · [Stable Releases](https://github.com/Gau
 
 ---
 
-## What's New in Glide Advanced v4.1 (#414)
+## What's New in Glide Advanced v4.1.1 (#415)
+
+### Highlights & Bug Fixes
+- Fixed home-feed startup flood (26 → 4 concurrent requests) so search, streams & playlist artwork never stall
+- Fixed wrong downloaded cover art (e.g. *Pal Pal* by Afusic): keeps exact online artwork & strictly verifies iTunes title + artist
+- Fast stream loading restored via chunked pre-warming, smart disk cache & 200ms start buffer
+- Fixed search ranking & Top Result accuracy matching Glide Original (exact hits like *Dilbar* & *Kesariya* win Top Result)
+- Fixed playlist cover artwork loading with original URL fallback
+- Automatic one-time What's New popup after every app update
+- Solid opaque dialogs, sheets & search dropdowns with zero bleed-through
 
 ### Audio & Sound FX
 - Real Vocal Remover (Sing Mode) keeping sub-bass clean
@@ -107,7 +116,6 @@ Made with ❤️ by **Gautam Yadav** · [Stable Releases](https://github.com/Gau
 - Smart Storage Cleaner & Duplicate Track Finder
 
 ### Fixes & Polish
-- Solid opaque dialogs with zero background bleed-through
 - Trimmed clips use separate titles so full songs stay intact
 - Wider Floating Lyrics pill for clean, full-line reading
 - Consistent accent tinting across all sliders & switches
