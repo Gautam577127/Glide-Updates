@@ -5,7 +5,7 @@
 **Fast, clean & ad-free offline and online music player by Gautam Yadav**
 
 [![Stable](https://img.shields.io/badge/Stable-v3.3-1ED760?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Gautam577127/Glide-Updates/releases/tag/latest-ota)
-[![Advanced Beta](https://img.shields.io/badge/Advanced%20Beta-v4.1.1-FA2D48?style=for-the-badge&logo=applemusic&logoColor=white)](https://github.com/Gautam577127/Glide-Updates/releases/tag/beta-ota)
+[![Advanced Beta](https://img.shields.io/badge/Advanced%20Beta-v4.1.2-FA2D48?style=for-the-badge&logo=applemusic&logoColor=white)](https://github.com/Gautam577127/Glide-Updates/releases/tag/beta-ota)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#installation--updates)
 [![Privacy](https://img.shields.io/badge/Tracking-None-0A84FF?style=for-the-badge&logo=shield&logoColor=white)](#privacy)
 
@@ -20,16 +20,16 @@
 | Version | Type | Size | Android | Link |
 | :--- | :---: | :---: | :---: | :---: |
 | **🟢 Glide v3.3** | Stable | `3.2 MB` | 8.0+ | [⬇️ Download APK](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.3-signed.apk) · [Notes](https://github.com/Gautam577127/Glide-Updates/releases/tag/latest-ota) |
-| **🔴 Glide Advanced v4.1.1** | Beta | `68.3 MB` | 8.0+ | [⬇️ Download APK](https://github.com/Gautam577127/Glide-Updates/releases/download/beta-ota/Glide-Advanced-v4.1.1-signed.apk) · [Notes](https://github.com/Gautam577127/Glide-Updates/releases/tag/beta-ota) |
+| **🔴 Glide Advanced v4.1.2** | Beta | `68.3 MB` | 8.0+ | [⬇️ Download APK](https://github.com/Gautam577127/Glide-Updates/releases/download/beta-ota/Glide-Advanced-v4.1.2-signed.apk) · [Notes](https://github.com/Gautam577127/Glide-Updates/releases/tag/beta-ota) |
 
 > - Choose **Glide v3.3 (Stable)** if you want a super-light, simple everyday player.
-> - Choose **Glide Advanced v4.1.1 (Beta)** if you want the **Apple Music–style** design, pro audio tuning, automatic intro/outro cutting, and extra smart features.
+> - Choose **Glide Advanced v4.1.2 (Beta)** if you want the **Apple Music–style** design, pro audio tuning, automatic intro/outro cutting, and extra smart features.
 
 ---
 
 ## ⚖️ Stable vs Advanced
 
-| Feature | 🟢 Glide v3.3 | 🔴 Glide Advanced v4.1.1 |
+| Feature | 🟢 Glide v3.3 | 🔴 Glide Advanced v4.1.2 |
 | :--- | :---: | :---: |
 | **📦 App Size** | `3.2 MB` *(Ultra-light)* | `68.3 MB` *(Full engine)* |
 | **🎨 Design & Profiles** | Midnight & Accent Themes | **Apple Music *(default)***, Spotify, YouTube Music, Glide Studio + Custom Editor |
@@ -49,13 +49,12 @@
 
 ---
 
-## ✨ What’s New in Glide Advanced v4.1.1
+## ✨ What’s New in Glide Advanced v4.1.2
 
-- **⚡ Instant Streams & Search:** Restored chunked pre-warming, fixed the home-feed startup flood, and matched Glide Original's Top Result ranking (*Dilbar*, *Kesariya*, artists & playlists).
-- **🖼️ Exact Artwork Everywhere:** Downloads keep the real online cover (fixing mismatches like *Pal Pal* by Afusic) and playlist covers load reliably.
-- **🎉 Auto What's New Popup:** One-time post-update changelog dialog plus clean sectioned notes inside **Settings → About**.
-- **🎨 Solid Opaque UI:** Every dialog, sheet & dropdown renders cleanly with zero bleed-through.
-- **🔊 Pro Audio & 14 Flagship Features:** Vocal Remover, Slowed+Reverb/Lofi/8D, Spatial 3D Stage, Gapless Crossfade, Per-Device Audio Profiles, Lyrics Cards, Floating Mini-Lyrics, Lossless Clip Cutter, Download Queue & more.
+- **🎤 Permanent Lyrics Sync Fix:** Fixed the LRCLIB `null` bug, eliminated the 200-line animator storm, snapped lyrics instantly on seek/tab switch, healed stuck offsets, and tightened matching to `±8s`.
+- **🎚️ Dual-Deck Crossfade & DSP Stability:** Per-deck ownership prevents DSP drops/crackling, fixed ExoPlayer `2.5s` seek freeze, and fixed `Pulse` visualizer mode sync.
+- **⚡ Long-Session Reliability:** Eliminated the `512 KB/song` proxy memory leak, hardened Smart Cache atomic writes, added low-RAM trimming, and fixed headset Play & Wi-Fi↔Cellular recovery.
+- **🔍 Instant Search & Exact Artwork:** Top Result accuracy (*Dilbar*, *Kesariya*, *remix*, *Post Malone*), real online cover preservation (*Pal Pal*), and reliable playlist artwork.
 
 ---
 
@@ -84,40 +83,29 @@ Made with ❤️ by **Gautam Yadav** · [Stable Releases](https://github.com/Gau
 
 ---
 
-## What's New in Glide Advanced v4.1.1 (#415)
+## What's New in Glide Advanced v4.1.2 (#416)
 
-### Highlights & Bug Fixes
-- Fixed home-feed startup flood (26 → 4 concurrent requests) so search, streams & playlist artwork never stall
-- Fixed wrong downloaded cover art (e.g. *Pal Pal* by Afusic): keeps exact online artwork & strictly verifies iTunes title + artist
-- Fast stream loading restored via chunked pre-warming, smart disk cache & 200ms start buffer
-- Fixed search ranking & Top Result accuracy matching Glide Original (exact hits like *Dilbar* & *Kesariya* win Top Result)
-- Fixed playlist cover artwork loading with original URL fallback
-- Automatic one-time What's New popup after every app update
-- Solid opaque dialogs, sheets & search dropdowns with zero bleed-through
+### Lyrics Sync & Visualizer Fixes
+- Fixed LRCLIB JSON `null` lyrics bug so songs find real karaoke timestamps instead of displaying `null`
+- Prefer synced karaoke lyrics over plain-only results when searching LRCLIB
+- Eliminated 200-line UI-thread animator storm that caused lyrics lag/drift after long use
+- Lyrics jump straight to live playback time when loading mid-song or switching tabs
+- Healed stuck global lyrics offset & synced nudges live to Floating Mini-Lyrics (tap `0.0s` to reset)
+- Tightened LRCLIB matching (`±8s` + strict title/artist check) with 5-min miss cache
+- Fixed `Pulse` visualizer chip normalization
 
-### Audio & Sound FX
-- Real Vocal Remover (Sing Mode) keeping sub-bass clean
-- Slowed + Reverb, Lofi & 8D Audio real-time FX modes
-- Headphone Spatial 3D Stage (`Off` / `Studio` / `Concert Hall`)
-- True Gapless & Equal-Power Crossfade (`0–12s` dual-deck)
-- Per-Device Audio Profiles for Bluetooth, wired & speaker
+### Playback, DSP & Long-Session Stability
+- Fixed ExoPlayer `2.5s` seek freeze so timeline & lyrics snap instantaneously
+- Fixed Dual-Deck Crossfade DSP drop & buffer corruption via per-deck ownership tokens
+- Stopped `512 KB/song` proxy RAM leak & hardened Smart Cache atomic writes
+- Fixed MediaSession/headset Play, Wi-Fi↔Cellular recovery & low-RAM memory trimming
+- Fixed Top Result intent matching (`remix` & `Post Malone`)
+- Lowered Sing Mode normalizer cap to reduce pumping/hiss
 
-### Lyrics & Visuals
-- Shareable `1080×1350` Lyrics & Song Cards with 5 themes
-- Floating Mini-Lyrics pill overlay over other apps
-- Larger glowing Karaoke active line with smooth spring
-- Live breathing Ambient Canvas behind Now Playing
-- Playlist Cover Studio with 5 Auto Mood Art styles
-
-### Library & Tools
-- Lossless Clip & Ringtone Cutter with peak-hook suggestion
-- Live Download Queue Manager with retry, cancel & badge
-- Listening Timeline (`Today`, `7 Days`, `Late Night`, `All Time`)
-- Smart Storage Cleaner & Duplicate Track Finder
-
-### Fixes & Polish
-- Trimmed clips use separate titles so full songs stay intact
-- Wider Floating Lyrics pill for clean, full-line reading
-- Consistent accent tinting across all sliders & switches
+### Audio, Visuals & Tools (v4.1–v4.1.1)
+- Real Vocal Remover (Sing Mode), Slowed+Reverb/Lofi/8D, Spatial 3D Stage, Gapless Crossfade & Per-Device Audio Profiles
+- Shareable `1080×1350` Lyrics & Song Cards, Floating Mini-Lyrics pill, Ambient Canvas & Playlist Cover Studio
+- Lossless Clip & Ringtone Cutter, Live Download Queue Manager, Listening Timeline & Smart Storage Cleaner
+- Home-feed startup flood fix (`26 → 4`), exact downloaded cover art & automatic What's New popup
 
 ---
