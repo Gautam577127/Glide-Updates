@@ -5,7 +5,7 @@
 **Fast, clean & ad-free offline and online music player by Gautam Yadav**
 
 [![Stable](https://img.shields.io/badge/Stable-v3.3.1-1ED760?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Gautam577127/Glide-Updates/releases/tag/latest-ota)
-[![Advanced Beta](https://img.shields.io/badge/Advanced%20Beta-v4.1.3-FA2D48?style=for-the-badge&logo=applemusic&logoColor=white)](https://github.com/Gautam577127/Glide-Updates/releases/tag/beta-ota)
+[![Advanced Beta](https://img.shields.io/badge/Advanced%20Beta-v4.1.4-FA2D48?style=for-the-badge&logo=applemusic&logoColor=white)](https://github.com/Gautam577127/Glide-Updates/releases/tag/beta-ota)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#installation--updates)
 [![Privacy](https://img.shields.io/badge/Tracking-None-0A84FF?style=for-the-badge&logo=shield&logoColor=white)](#privacy)
 
@@ -20,16 +20,16 @@
 | Version | Type | Size | Android | Link |
 | :--- | :---: | :---: | :---: | :---: |
 | **🟢 Glide v3.3.1** | Stable | `3.2 MB` | 8.0+ | [⬇️ Download APK](https://github.com/Gautam577127/Glide-Updates/releases/download/latest-ota/Glide-v3.3.1-signed.apk) · [Notes](https://github.com/Gautam577127/Glide-Updates/releases/tag/latest-ota) |
-| **🔴 Glide Advanced v4.1.3** | Beta | `68.3 MB` | 8.0+ | [⬇️ Download APK](https://github.com/Gautam577127/Glide-Updates/releases/download/beta-ota/Glide-Advanced-v4.1.3-signed.apk) · [Notes](https://github.com/Gautam577127/Glide-Updates/releases/tag/beta-ota) |
+| **🔴 Glide Advanced v4.1.4** | Beta | `68.3 MB` | 8.0+ | [⬇️ Download APK](https://github.com/Gautam577127/Glide-Updates/releases/download/beta-ota/Glide-Advanced-v4.1.4-signed.apk) · [Notes](https://github.com/Gautam577127/Glide-Updates/releases/tag/beta-ota) |
 
 > - Choose **Glide v3.3.1 (Stable)** if you want a super-light, simple everyday player.
-> - Choose **Glide Advanced v4.1.3 (Beta)** if you want the **Apple Music–style** design, pro audio tuning, automatic intro/outro cutting, and extra smart features.
+> - Choose **Glide Advanced v4.1.4 (Beta)** if you want the **Apple Music–style** design, pro audio tuning, automatic intro/outro cutting, and extra smart features.
 
 ---
 
 ## ⚖️ Stable vs Advanced
 
-| Feature | 🟢 Glide v3.3.1 | 🔴 Glide Advanced v4.1.3 |
+| Feature | 🟢 Glide v3.3.1 | 🔴 Glide Advanced v4.1.4 |
 | :--- | :---: | :---: |
 | **📦 App Size** | `3.2 MB` *(Ultra-light)* | `68.3 MB` *(Full engine)* |
 | **🎨 Design & Profiles** | Midnight & Accent Themes | **Apple Music *(default)***, Spotify, YouTube Music, Glide Studio + Custom Editor |
@@ -49,7 +49,7 @@
 
 ---
 
-## ✨ What’s New in Glide Advanced v4.1.3
+## ✨ What’s New in Glide Advanced v4.1.4
 
 - **🎧 Ear-Safe 4D / 8D / 16D Surround Orbit:** Fixed blank earbud irritation with minimum ear floors (`42–60%`), centered sub-bass, and real Haas/ITD micro-delay — combinable with `Slow+Rev` or `Lofi`.
 - **📶 Polite Wi-Fi Requests:** Cut home-feed burst from `33 → ~6` queries (`30-min` cache) to prevent Google IP `HTTP 403` rate-limits.
@@ -83,29 +83,39 @@ Made with ❤️ by **Gautam Yadav** · [Stable Releases](https://github.com/Gau
 
 ---
 
-## What's New in Glide Advanced v4.1.3 (#417)
+## What's New in Glide Advanced v4.1.4 (#418)
 
-### Lyrics Sync & Visualizer Fixes
-- Fixed LRCLIB JSON `null` lyrics bug so songs find real karaoke timestamps instead of displaying `null`
-- Prefer synced karaoke lyrics over plain-only results when searching LRCLIB
-- Eliminated 200-line UI-thread animator storm that caused lyrics lag/drift after long use
-- Lyrics jump straight to live playback time when loading mid-song or switching tabs
-- Healed stuck global lyrics offset & synced nudges live to Floating Mini-Lyrics (tap `0.0s` to reset)
-- Tightened LRCLIB matching (`±8s` + strict title/artist check) with 5-min miss cache
-- Fixed `Pulse` visualizer chip normalization
+### Highlights
+- Clean, minimal **About** page (removed technical diagnostics & moved **Check for Updates** to the top)
+- Every feature note now shows the exact place to open it
 
-### Playback, DSP & Long-Session Stability
-- Fixed ExoPlayer `2.5s` seek freeze so timeline & lyrics snap instantaneously
-- Fixed Dual-Deck Crossfade DSP drop & buffer corruption via per-deck ownership tokens
-- Stopped `512 KB/song` proxy RAM leak & hardened Smart Cache atomic writes
-- Fixed MediaSession/headset Play, Wi-Fi↔Cellular recovery & low-RAM memory trimming
-- Fixed Top Result intent matching (`remix` & `Post Malone`)
-- Lowered Sing Mode normalizer cap to reduce pumping/hiss
+### Sound & FX — Where to Find
+- **4D / 8D / 16D Ear-Safe Surround Orbit** → `Now Playing → FX`
+- **Slowed + Reverb & Lofi modes** → `Now Playing → FX`
+- **Vocal Remover (Sing Mode)** → `Now Playing → FX` *(or `Sing` button)*
+- **Spatial 3D Stage (`Studio` / `Concert Hall`)** → `Now Playing → FX`
+- **Gapless & Crossfade (`0–12s`)** → `Now Playing → FX`
+- **Per-Device Audio Profiles** → `Settings → Sound & EQ`
 
-### Audio, Visuals & Tools (v4.1–v4.1.1)
-- Real Vocal Remover (Sing Mode), Slowed+Reverb/Lofi/8D, Spatial 3D Stage, Gapless Crossfade & Per-Device Audio Profiles
-- Shareable `1080×1350` Lyrics & Song Cards, Floating Mini-Lyrics pill, Ambient Canvas & Playlist Cover Studio
-- Lossless Clip & Ringtone Cutter, Live Download Queue Manager, Listening Timeline & Smart Storage Cleaner
-- Home-feed startup flood fix (`26 → 4`), exact downloaded cover art & automatic What's New popup
+### Lyrics & Visuals — Where to Find
+- **Shareable Lyrics & Song Cards** → `Now Playing → Lyrics → Card` *(or hold any line)*
+- **Floating Mini-Lyrics Pill** → `Now Playing → Lyrics → Pin`
+- **Live Synced Karaoke Lyrics & `0.0s` reset** → `Now Playing → Lyrics`
+- **Live Ambient Canvas backdrop** → `Now Playing → FX`
+- **Halo / Bars / Silk / Pulse visualizers** → `Now Playing → Song`
+- **Playlist Cover Studio** → `Library → Playlists → ⋮ → Edit Cover`
+
+### Library & Tools — Where to Find
+- **Clip & Ringtone Cutter** → `Offline Song → ⋮ → Cut Clip / Ringtone`
+- **Download Queue Manager** → `Top bar ↓ icon` *(or `Settings → Downloads`)*
+- **Listening Timeline** → `Settings → Stats & Taste`
+- **Smart Storage Cleaner & Duplicate Finder** → `Settings → General`
+- **Appearance Profiles** → `Settings → top banner`
+
+### Recent Fixes
+- Fixed `"null"` lyrics & long-session lyrics drift
+- Fixed Wi-Fi home-feed request bursts & fast streaming
+- Fixed search Top Result accuracy & exact downloaded artwork
+- Fixed Update Available popup scrolling & solid backgrounds
 
 ---
